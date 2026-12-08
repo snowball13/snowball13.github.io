@@ -32,26 +32,26 @@ For two months, I was lucky enough to have an internship working in the Science 
 
 ## Education
 
-#### Imperial College London
+**Imperial College London** \
 PhD in Mathematics with MPE CDT, 2017-2021
 
-#### Imperial College London
+**Imperial College London** \
 MRes in Mathematics with MPE CDT, 2016-2017
 
-#### University of Bath
+**University of Bath** \
 MMath(Hons) Mathematics with year long work placement, 2011-2016
 
 
 ## Experience
 
-#### Canopy Simulations Ltd (Michelin)
+**Canopy Simulations Ltd (Michelin)** \
 Vehicle Modelling and Software Engineer, 2025-Present
 
-#### Parasolid (Siemens Digital Industries Software)
+**Parasolid (Siemens Digital Industries Software)** \
 Software Engineer, 2021-2025
 
-#### Met Office
+**Met Office** \
 Internship, 2019
 
-#### Quintessa Ltd 
+**Quintessa Ltd** \
 Internship, 2013-2014

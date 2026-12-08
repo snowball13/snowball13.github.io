@@ -1,3 +1,5 @@
+# Dr Ben Snowball
+
 ## About Me
 
 Hi! I am a Vehicle Modeller and Software Engineer working for the Simulation Development team of [Canopy Simulations](https://simulation.michelin.com/canopy), part of Michelin Simulation Services. Canopy develops vehicle modelling software, creating an advanced  package at all levels of motor racing, configuring and solving optimal control problems using collocation.
@@ -28,26 +30,26 @@ For two months, I was lucky enough to have an internship working in the Science 
 
 ## Education
 
-### Imperial College London
-##### PhD in Mathematics with MPE CDT, 2017-2021
+#### Imperial College London
+PhD in Mathematics with MPE CDT, 2017-2021
 
-### Imperial College London
-##### MRes in Mathematics with MPE CDT, 2016-2017
+#### Imperial College London
+MRes in Mathematics with MPE CDT, 2016-2017
 
-### University of Bath
-##### MMath(Hons) Mathematics with year long work placement, 2011-2016
+#### University of Bath
+MMath(Hons) Mathematics with year long work placement, 2011-2016
 
 
 ## Experience
 
-### Canopy Simulations Ltd (Michelin)
-##### Vehicle Modelling and Software Engineer, 2025-Present
+#### Canopy Simulations Ltd (Michelin)
+Vehicle Modelling and Software Engineer, 2025-Present
 
-### Parasolid (Siemens Digital Industries Software)
-##### Software Engineer, 2021-2025
+#### Parasolid (Siemens Digital Industries Software)
+Software Engineer, 2021-2025
 
-### Met Office
-##### Internship, 2019
+#### Met Office
+Internship, 2019
 
-### Quintessa Ltd 
-##### Internship, 2013-2014
+#### Quintessa Ltd 
+Internship, 2013-2014
